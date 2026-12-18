@@ -1,1 +1,0 @@
-{"name": "DM Transport", "short_name": "DM Transport", "start_url": "/", "display": "standalone", "background_color": "#20242A", "theme_color": "#AA0830", "icons": [{"src": "/assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}, {"src": "/assets/favicon.svg", "sizes": "any", "type": "image/svg+xml"}]}
